@@ -162,7 +162,6 @@
     <div class="ov" id="md"><div class="card"><button class="x" id="cl" aria-label="Tutup">×</button><div id="bd"></div></div></div>
 <script>
 
-// ====== EDIT DATA KAMU DI SINI ======
 const D={
  name:"RONI SAMUDRA", tagline:"UI/UX DESIGNER · DATA ANALIS · PENULIS · PEMBUAT KONTEN · SOFTWARE ENGINEER",
  about:"Halo! Saya Roni Samudra. Saya adalah seorang Mahasiswa Sistem Informasi di Universitas Hamzanwadi, saya sangat senang mempelajari hal-hal baru (terutama dalam bidang teknologi informasi), menjelajahi alam, menulis puisi, dan masih banyak lagi.",
@@ -177,7 +176,7 @@ const D={
  tasks:[
   {t:"UTS Take Home: SELECT ke JTable di JFrame",date:"2026",d:"Menampilkan hasil operasi SELECT dari database ke dalam tabel (JTable) pada JFrame, dikerjakan di Apache NetBeans.",tags:["Java","NetBeans","JTable","Database"],link:""},
   {t:"Judul Tugas Lain",date:"2025",d:"Mata kuliah, deskripsi singkat, dan hasilnya.",tags:["Mata Kuliah"],link:""}],
- photo:"",
+ photo:"foto.jp",
  youtube:"https://www.youtube.com/@rsamudra07",
  instagram:["https://www.instagram.com/rvizenxiio"]
 };
@@ -222,7 +221,7 @@ $('cl').onclick=hide;$('md').onclick=e=>{if(e.target.id==='md')hide()};
 $('go').onclick=()=>{$('intro').classList.remove('on');started=true;snd(800);hud()};
 $('nav').innerHTML='Lewati permainan: '+T.map(t=>`<button data-k="${t.k}">${t.l}</button>`).join('');
 $('nav').onclick=e=>{const k=e.target.dataset.k;if(k)show(k)};
-// ---- gambar ----
+
 function cactus(cx,h,s){x.strokeStyle='#2f5d34';x.lineCap='round';x.lineWidth=s;x.beginPath();x.moveTo(cx,G+4);x.lineTo(cx,G-h);x.moveTo(cx,G-h*.45);x.lineTo(cx-s*1.6,G-h*.45);x.lineTo(cx-s*1.6,G-h*.75);x.moveTo(cx,G-h*.6);x.lineTo(cx+s*1.6,G-h*.6);x.lineTo(cx+s*1.6,G-h*.85);x.stroke()}
 function scene(){
  let g=x.createLinearGradient(0,0,0,G);g.addColorStop(0,'#1b1030');g.addColorStop(.55,'#c8453f');g.addColorStop(1,'#f4a94e');x.fillStyle=g;x.fillRect(0,0,W,H);
@@ -248,7 +247,7 @@ function arm(sx,sy,r){
  const L=(7-r*1.2)*u;
  x.strokeStyle='#a63d2f';x.lineCap='round';x.lineWidth=2*u;x.beginPath();x.moveTo(0,0);x.lineTo(L,0);x.stroke();
  x.fillStyle='#e0a982';x.beginPath();x.arc(L,0,1.1*u,0,7);x.fill();
- // Colt Single Action Army: grip kayu melengkung, frame, silinder beralur, laras panjang, batang ejector, pelatuk
+ 
  x.fillStyle='#7a4a24';x.beginPath();x.moveTo(L-.3*u,.2*u);x.lineTo(L+.7*u,.2*u);x.lineTo(L+.3*u,2.6*u);x.lineTo(L-1*u,2.9*u);x.lineTo(L-.8*u,1.2*u);x.closePath();x.fill();
  x.fillStyle='#4b5058';x.fillRect(L-.3*u,-.9*u,2.5*u,1.3*u);x.fillRect(L-.7*u,-1.4*u,.8*u,1*u);
  x.fillStyle='#aab1ba';x.fillRect(L+.7*u,-1.1*u,1.5*u,1.6*u);x.fillStyle='#5a6068';for(let k=1;k<4;k++)x.fillRect(L+.7*u+k*.37*u,-1.1*u,.1*u,1.6*u);
@@ -257,6 +256,7 @@ function arm(sx,sy,r){
  x.strokeStyle='#c9a227';x.lineWidth=.25*u;x.beginPath();x.arc(L+.6*u,.5*u,.8*u,0,Math.PI);x.stroke();
  if(r>.55){x.fillStyle='#ffd24a';x.beginPath();x.arc(L+7.6*u,-.4*u,2*u*r,0,7);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(L+7.3*u,-.4*u,u,0,7);x.fill()}
  x.restore()}
+    
 function cowboy(){
  const u=Math.min(H*.011,W*.02,12),cx=W/2,by=H-52;U=u;
  rcs=rcs.map(v=>Math.max(0,v-.07));
